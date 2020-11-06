@@ -58,3 +58,10 @@ Q2. What is the complexity of your algorithm ?
 Q3. Do you think your algorithm is the most efficient approach to this problem. Justify your
 answer.
 
+## 参考链接
+
+1.《Java-线程》
+链接: https://www.515code.com/posts/0dcvvor4/ 
+
+2.《Java输入输出流》
+链接: https://www.515code.com/posts/54uh4ne4/ 
